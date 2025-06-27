@@ -1,4 +1,6 @@
-## Asistencia PRoA : ![PRoA](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReI3H1NMBfpz2xVfIIois7wzU1FSi0I6Usmw&s)
+ ![PRoA](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReI3H1NMBfpz2xVfIIois7wzU1FSi0I6Usmw&s)
+
+## Asistencia PRoA :
 
 ** Justificación del Proyecto:**
 Actualmente, muchas escuelas aún registran la asistencia de forma manual, usando formularios en papel o planillas de Excel. Esto genera errores frecuentes, pérdida de datos y dificultad para hacer seguimiento histórico de la asistencia de los estudiantes.
