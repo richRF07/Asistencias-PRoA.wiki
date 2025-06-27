@@ -1,4 +1,4 @@
-## Sprint 0 : 
+## Sprints :
 
 [Sprint 0](https://docs.google.com/document/d/1O9VBHqQnvTdRcEhUJKId4i-Q7g_tbLtvqOeT6rrZzz0/edit?tab=t.0#heading=h.j7orf70rmmk)
 
