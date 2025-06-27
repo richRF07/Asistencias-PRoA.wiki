@@ -2,7 +2,7 @@
 
 ## Asistencia PRoA :
 
-** Justificación del Proyecto:**
+## Justificación del Proyecto:
 
 Actualmente, muchas escuelas aún registran la asistencia de forma manual, usando formularios en papel o planillas de Excel. Esto genera errores frecuentes, pérdida de datos y dificultad para hacer seguimiento histórico de la asistencia de los estudiantes.
 
