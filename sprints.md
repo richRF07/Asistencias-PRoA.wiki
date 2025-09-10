@@ -6,3 +6,6 @@
 
 ### Sprint 1
  [Sprint 1](https://docs.google.com/document/d/1hcYHJNMy-aRb6sjatT5UgE84t8JV85KhcWJtCP3cDok/edit?tab=t.0#heading=h.q6hn9vqsaw4z)
+
+### Sprint 2
+ [Sprint 2](https://docs.google.com/document/d/1prVSGU57mdtIXck3w9UqM6t0MTY8Xlcnmbu5mSHI53w/edit?tab=t.0)
