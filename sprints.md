@@ -11,4 +11,4 @@
  [Sprint 2](https://docs.google.com/document/d/1prVSGU57mdtIXck3w9UqM6t0MTY8Xlcnmbu5mSHI53w/edit?tab=t.0)
 
 ### Sprint 3
-[Sprint 3((https://docs.google.com/document/d/1dLJi5aBzcXZjRLYCT6MK_O_svbxEaKPWUygFk3N9k3k/edit?tab=t.0))
+[Sprint 3(https://docs.google.com/document/d/1dLJi5aBzcXZjRLYCT6MK_O_svbxEaKPWUygFk3N9k3k/edit?tab=t.0)
