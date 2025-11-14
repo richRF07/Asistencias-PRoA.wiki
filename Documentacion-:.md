@@ -9,5 +9,4 @@
 
 ## Informe Tecnico [Informe](https://docs.google.com/document/d/1hztD5vyfn2UbLgmAXloXzpBxRl4LRguqMU9PG38sIb0/edit?usp=drive_link)
 
-### Repositorio de documentacion completa de tesis
-[DRIVE] (https://drive.google.com/drive/folders/1Wfxu7vT9M4GGgD4rfEYkqGQ7uWvVYeNL?usp=drive_link)
+### Repositorio de documentacion completa de tesis [Drive](https://drive.google.com/drive/folders/1Wfxu7vT9M4GGgD4rfEYkqGQ7uWvVYeNL?usp=drive_link)
